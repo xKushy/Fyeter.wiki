@@ -9,7 +9,7 @@ O objetivo principal dessa rede social é fornecer uma plataforma onde os usuár
 
 ![Feed](https://cdn.discordapp.com/attachments/1064666981841764413/1244343123501518918/image.png?ex=6654c457&is=665372d7&hm=cbb580fa142abc9b2734e2650638ec3a0600730f8067e3d35edb49aff81746c8&)
 
-![Upload](https://cdn.discordapp.com/attachments/1064666981841764413/1244343293249060934/image.pngex=6654c47f&is=665372ff&hm=bd10e52b9440a94879fec94cdd5cbf67d2696c7a35bcc8c86d0788bffa2ead26&)
+![Upload](https://cdn.discordapp.com/attachments/1064666981841764413/1244343293249060934/image.png?ex=6654c47f&is=665372ff&hm=bd10e52b9440a94879fec94cdd5cbf67d2696c7a35bcc8c86d0788bffa2ead26&)
 
 ![Profile](https://cdn.discordapp.com/attachments/1064666981841764413/1244343356352495788/image.png?ex=6654c48e&is=6653730e&hm=ef4602dfbf3016ad55815b0019d88a8dc208495998d3d9c7204eeca90bc65712&)
 
